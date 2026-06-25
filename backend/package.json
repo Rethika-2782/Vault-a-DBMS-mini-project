@@ -1,12 +1,12 @@
 {
   "name": "vaultea-backend",
   "version": "1.0.0",
-  "description": "Vaultéa - Personal Information Management System Backend",
+  "description": "Vault\u00e9a - Personal Information Management System Backend",
   "main": "src/server.js",
   "type": "module",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "node --watch src/server.js",
+    "start": "node init && node src/server.js",
+    "dev": "node init && node --watch src/server.js",
     "db:migrate": "node src/config/runMigrations.js"
   },
   "dependencies": {
